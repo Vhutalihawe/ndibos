@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="assets/theme.js"></script>
+    <link rel="preload" as="image" href="assets/ndibos-logo.jpeg">
+    <link rel="stylesheet" href="assets/reference.css">
+    <link rel="stylesheet" href="assets/site.css">
+    <link rel="stylesheet" href="assets/theme.css">
+    <link rel="stylesheet" href="assets/fonts.css">
+    <title>Admin — Ndibo&#x27;s Hair Salon</title>
+    <meta name="author" content="Ndibo&#x27;s Hair Salon">
+    <meta name="description" content="Salon staff sign-in to manage bookings.">
+    <meta name="robots" content="noindex">
+    <meta property="og:title" content="Admin — Ndibo&#x27;s Hair Salon">
+    <meta property="og:description" content="Salon staff sign-in to manage bookings.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+
+
+    <meta name="twitter:title" content="Admin — Ndibo&#x27;s Hair Salon">
+    <meta name="twitter:description" content="Salon staff sign-in to manage bookings.">
+    <meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_418egdvq4h8bv9zagkpxajeg80/59d7f6bafa06b12c5821c002410463f1_1796206033472.png">
+    <meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_418egdvq4h8bv9zagkpxajeg80/59d7f6bafa06b12c5821c002410463f1_1796206033472.png">
+    <script src="assets/site.js" defer></script>
+    <script src="assets/booking-store.js" defer></script>
+    <script src="assets/admin.js" defer></script>
+</head>
+  <body>
+    <div class="flex min-h-screen flex-col">
+      <header class="sticky top-0 z-40 border-b border-border bg-background/90 backdrop-blur-md">
+        <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
+          <a class="flex min-w-0 items-center gap-3" href="index.html"><img src="assets/ndibos-logo.jpeg" alt="" width="40" height="40" class="size-10 shrink-0 rounded-full border border-primary object-cover"/><span class="display truncate text-2xl text-foreground">Ndibo&#x27;s <span class="text-primary">Hair Salon</span></span></a>
+          <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+            <a class="rounded-full px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground data-[status=active]:text-primary" href="index.html">Home</a>
+            <a class="rounded-full px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground data-[status=active]:text-primary" href="services.html">Services</a>
+            <a class="rounded-full px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground data-[status=active]:text-primary" href="gallery.html">Gallery</a>
+            <a class="rounded-full px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground data-[status=active]:text-primary" href="about.html">About</a>
+            <a class="rounded-full px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground data-[status=active]:text-primary" href="faq.html">Questions</a>
+            <a class="rounded-full px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground data-[status=active]:text-primary" href="contact.html">Contact</a>
+          </nav>
+          <div class="flex shrink-0 items-center gap-2">
+            <a class="items-center justify-center gap-2 whitespace-nowrap text-sm font-medium cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-primary text-primary-foreground shadow hover:bg-primary/90 h-9 py-2 hidden rounded-full px-5 sm:inline-flex" href="booking.html">Book Your Seat</a>
+            <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground h-9 w-9 lg:hidden" aria-label="Open menu" type="button" aria-haspopup="dialog" aria-expanded="false" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button>
+          </div>
+        </div>
+      </header>
+      <main class="pb-20">
+        <section id="admin-login" class="mx-auto max-w-sm px-4 py-20">
+          <form id="admin-login-form" class="rounded-3xl border border-border bg-card p-8">
+            <h1 class="display text-4xl">
+              Admin login
+            </h1>
+            <p class="mt-2 text-sm text-muted-foreground">
+              For salon staff only.
+            </p>
+            <label for="admin-password" class="mt-6 block text-sm font-medium">Password</label>
+      <input id="admin-password" name="password" type="password" autocomplete="current-password" class="salon-input mt-2" required>
+      <button id="admin-sign-in" type="submit" class="salon-button salon-button-primary mt-5 h-11 w-full">Login</button>
+            <p id="login-message" class="mt-3 text-sm text-destructive" role="alert" hidden>
+            </p>
+          </form>
+        </section>
+        <section id="admin-dashboard" class="mx-auto max-w-6xl px-4 py-12 sm:px-6" hidden>
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <h1 class="display text-5xl">
+              Bookings
+            </h1>
+            <button id="admin-log-out" class="salon-button salon-button-outline" type="button">Log out</button>
+          </div>
+          <dl class="mt-8 grid grid-cols-2 gap-3 md:grid-cols-4">
+            <div class="rounded-2xl border border-border bg-card p-5">
+              <dt class="text-xs uppercase tracking-widest text-muted-foreground">
+                Today
+              </dt>
+              <dd data-total="today" class="display mt-1 text-4xl text-primary">
+                0
+              </dd>
+            </div>
+            <div class="rounded-2xl border border-border bg-card p-5">
+              <dt class="text-xs uppercase tracking-widest text-muted-foreground">
+                Pending
+              </dt>
+              <dd data-total="pending" class="display mt-1 text-4xl text-primary">
+                0
+              </dd>
+            </div>
+            <div class="rounded-2xl border border-border bg-card p-5">
+              <dt class="text-xs uppercase tracking-widest text-muted-foreground">
+                Confirmed
+              </dt>
+              <dd data-total="confirmed" class="display mt-1 text-4xl text-primary">
+                0
+              </dd>
+            </div>
+            <div class="rounded-2xl border border-border bg-card p-5">
+              <dt class="text-xs uppercase tracking-widest text-muted-foreground">
+                All bookings
+              </dt>
+              <dd data-total="all" class="display mt-1 text-4xl text-primary">
+                0
+              </dd>
+            </div>
+          </dl>
+          <div class="mt-8 flex flex-wrap items-center gap-2" id="status-filters" role="group" aria-label="Booking status">
+            <button type="button" data-status="all" class="admin-filter" aria-pressed="true">All</button>
+      <button type="button" data-status="pending" class="admin-filter" aria-pressed="false">Pending</button>
+      <button type="button" data-status="confirmed" class="admin-filter" aria-pressed="false">Confirmed</button>
+      <button type="button" data-status="completed" class="admin-filter" aria-pressed="false">Completed</button>
+      <button type="button" data-status="cancelled" class="admin-filter" aria-pressed="false">Cancelled</button>
+      <label class="ml-auto flex items-center gap-2 text-sm text-muted-foreground">Branch
+        <select id="branch-filter" class="h-9 rounded-full border border-border bg-card px-3 text-foreground">
+          <option value="all">All</option>
+          <option value="Mpandoni">Mpandoni</option>
+          <option value="Habegwa">Habegwa</option>
+        </select>
+      </label>
+          </div>
+          <div class="admin-tools">
+            <label for="booking-filter" class="sr-only">Search bookings</label>
+      <input id="booking-filter" type="search" class="salon-input" placeholder="Search name, phone or booking number">
+      <label for="date-filter" class="sr-only">Filter by date</label>
+      <input id="date-filter" type="date" class="salon-input">
+      <button id="export-bookings" type="button" class="salon-button salon-button-outline">Export CSV</button>
+      <button id="clear-bookings" type="button" class="salon-button salon-button-ghost text-destructive">Clear bookings</button>
+          </div>
+          <p id="admin-message" class="mt-4 text-sm" role="status" hidden>
+          </p>
+          <div id="bookings-list" class="mt-6 space-y-3">
+          </div>
+        </section>
+        <template id="booking-card">
+        <article class="rounded-2xl border border-border bg-card p-5">
+          <div class="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-3">
+            <div class="min-w-0">
+              <h2 data-value="name" class="truncate text-lg font-semibold">
+              </h2>
+              <p data-value="service" class="text-sm text-muted-foreground">
+              </p>
+            </div>
+            <span data-value="status" class="admin-status"></span>
+          </div>
+          <dl class="mt-4 grid grid-cols-2 gap-3 text-sm sm:grid-cols-4">
+            <div>
+              <dt class="text-muted-foreground">
+                Branch
+              </dt>
+              <dd data-value="branch" class="font-semibold">
+              </dd>
+            </div>
+            <div>
+              <dt class="text-muted-foreground">
+                Date
+              </dt>
+              <dd data-value="date" class="font-semibold">
+              </dd>
+            </div>
+            <div>
+              <dt class="text-muted-foreground">
+                Time
+              </dt>
+              <dd data-value="time" class="font-semibold">
+              </dd>
+            </div>
+            <div>
+              <dt class="text-muted-foreground">
+                Phone
+              </dt>
+              <dd data-value="phone" class="font-semibold">
+              </dd>
+            </div>
+          </dl>
+          <p data-value="notes" class="mt-3 rounded-xl bg-muted px-3 py-2 text-sm text-muted-foreground" hidden>
+          </p>
+          <div class="mt-4 flex flex-wrap items-center gap-2">
+            <button type="button" class="salon-button salon-button-primary" data-action="confirmed">Confirm</button>
+        <button type="button" class="salon-button salon-button-primary" data-action="completed">Mark completed</button>
+        <button type="button" class="salon-button salon-button-outline" data-action="cancelled">Cancel booking</button>
+        <a class="salon-button salon-button-ghost" data-contact="call">Call</a>
+        <a class="salon-button salon-button-ghost" data-contact="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <button type="button" class="salon-button salon-button-ghost ml-auto text-destructive" data-action="delete">Delete</button>
+          </div>
+        </article>
+        </template>
+      </main>
+      <footer class="mt-24 border-t border-border bg-surface">
+        <div class="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-4">
+          <div class="md:col-span-2">
+            <p class="display text-3xl">
+              Ndibo&#x27;s <span class="text-primary">Hair Salon</span>
+            </p>
+            <p class="mt-3 max-w-sm font-serif text-lg italic text-muted-foreground">
+              Every cut tells a story. Mastering the art of grooming since 2015.
+            </p>
+            <div class="mt-5 flex flex-wrap gap-4 text-sm">
+              <a href="tel:+27818650310" class="inline-flex items-center gap-2 hover:text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone size-4 text-primary" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg> +27 81 865 0310</a>
+              <a href="https://wa.me/27818650310" target="_blank" rel="noreferrer" class="inline-flex items-center gap-2 hover:text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle size-4 text-primary" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path></svg> WhatsApp</a>
+            </div>
+          </div>
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-widest text-primary">
+              Pages
+            </p>
+            <ul class="mt-4 space-y-2 text-sm text-muted-foreground">
+              <li>
+                <a class="hover:text-foreground" href="services.html">Services &amp; prices</a>
+              </li>
+              <li>
+                <a class="hover:text-foreground" href="gallery.html">Gallery</a>
+              </li>
+              <li>
+                <a class="hover:text-foreground" href="about.html">About Ndibo</a>
+              </li>
+              <li>
+                <a class="hover:text-foreground" href="faq.html">Questions &amp; answers</a>
+              </li>
+              <li>
+                <a class="hover:text-foreground" href="booking.html">Book appointment</a>
+              </li>
+              <li>
+                <a class="hover:text-foreground" href="check-booking.html">Check booking status</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-widest text-primary">
+              Open
+            </p>
+            <ul class="mt-4 space-y-3 text-sm text-muted-foreground">
+              <li>
+                <span class="block text-foreground">Mpandoni Branch</span>Tue, Thu, Sat: 07:20–19:00
+              </li>
+              <li>
+                <span class="block text-foreground">Habegwa Branch</span>Mon, Wed, Fri: 09:00–19:00
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="border-t border-border">
+          <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-5 text-xs text-muted-foreground sm:px-6">
+            <p>
+              © 2026 Ndibo&#x27;s Hair Salon. All rights reserved.
+            </p>
+            <a class="hover:text-foreground active" href="admin.html" data-status="active" aria-current="page">Admin</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

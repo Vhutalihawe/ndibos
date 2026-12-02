@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="assets/theme.js"></script>
+    <link rel="preload" as="image" href="assets/ndibos-logo.jpeg">
+    <link rel="stylesheet" href="assets/reference.css">
+    <link rel="stylesheet" href="assets/site.css">
+    <link rel="stylesheet" href="assets/theme.css">
+    <link rel="stylesheet" href="assets/fonts.css">
+    <title>Check your booking — Ndibo&#x27;s Hair Salon</title>
+    <meta name="author" content="Ndibo&#x27;s Hair Salon">
+    <meta name="description" content="Enter your phone number to see your appointments at Ndibo&#x27;s Hair Salon and their status.">
+    <meta property="og:title" content="Check your booking — Ndibo&#x27;s Hair Salon">
+    <meta property="og:description" content="Enter your phone number to see your appointments at Ndibo&#x27;s Hair Salon and their status.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+
+
+    <meta name="twitter:title" content="Check your booking — Ndibo&#x27;s Hair Salon">
+    <meta name="twitter:description" content="Enter your phone number to see your appointments at Ndibo&#x27;s Hair Salon and their status.">
+    <meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_418egdvq4h8bv9zagkpxajeg80/59d7f6bafa06b12c5821c002410463f1_1796206033472.png">
+    <meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_418egdvq4h8bv9zagkpxajeg80/59d7f6bafa06b12c5821c002410463f1_1796206033472.png">
+    <script src="assets/site.js" defer></script>
+    <script src="assets/booking-store.js" defer></script>
+    <script src="assets/booking.js" defer></script>
+  </head>
+  <body>
+    <div class="flex min-h-screen flex-col">
+      <header class="sticky top-0 z-40 border-b border-border bg-background/90 backdrop-blur-md">
+        <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
+          <a class="flex min-w-0 items-center gap-3" href="index.html"><img src="assets/ndibos-logo.jpeg" alt="" width="40" height="40" class="size-10 shrink-0 rounded-full border border-primary object-cover"/><span class="display truncate text-2xl text-foreground">Ndibo&#x27;s <span class="text-primary">Hair Salon</span></span></a>
+          <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+            <a class="rounded-full px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground data-[status=active]:text-primary" href="index.html">Home</a>
+            <a class="rounded-full px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground data-[status=active]:text-primary" href="services.html">Services</a>
+            <a class="rounded-full px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground data-[status=active]:text-primary" href="gallery.html">Gallery</a>
+            <a class="rounded-full px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground data-[status=active]:text-primary" href="about.html">About</a>
+            <a class="rounded-full px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground data-[status=active]:text-primary" href="faq.html">Questions</a>
+            <a class="rounded-full px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground data-[status=active]:text-primary" href="contact.html">Contact</a>
+          </nav>
+          <div class="flex shrink-0 items-center gap-2">
+            <a class="items-center justify-center gap-2 whitespace-nowrap text-sm font-medium cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-primary text-primary-foreground shadow hover:bg-primary/90 h-9 py-2 hidden rounded-full px-5 sm:inline-flex" href="booking.html">Book Your Seat</a>
+            <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground h-9 w-9 lg:hidden" aria-label="Open menu" type="button" aria-haspopup="dialog" aria-expanded="false" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button>
+          </div>
+        </div>
+      </header>
+      <main class="flex-1">
+        <section class="mx-auto max-w-6xl px-4 pb-10 pt-14 sm:px-6 sm:pt-20">
+          <p class="text-xs font-semibold uppercase tracking-[0.3em] text-primary">
+            Check booking
+          </p>
+          <h1 class="display mt-3 text-5xl sm:text-7xl">
+            Check your <span class="text-primary">booking</span>
+          </h1>
+          <p class="mt-5 max-w-2xl text-lg text-muted-foreground">
+            Enter your phone number to view your appointments.
+          </p>
+        </section>
+        <section class="mx-auto max-w-2xl px-4 sm:px-6">
+          <form id="lookup-form" class="rounded-3xl border border-border bg-card p-6">
+            <label class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70" for="check-phone">Phone number</label>
+            <div class="mt-2 flex gap-3">
+              <input type="tel" class="flex min-w-0 w-full rounded-md border border-input bg-transparent px-3 py-1 text-base shadow-sm transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50 md:text-sm h-11" id="check-phone" autocomplete="tel" inputmode="tel" placeholder="081 865 0310" maxlength="20" value=""/><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-primary text-primary-foreground shadow hover:bg-primary/90 py-2 h-11 shrink-0 rounded-full px-6" type="submit"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg> <span>Search</span></button>
+            </div>
+            <p id="lookup-storage-hint" class="mt-3 text-sm text-muted-foreground" hidden>Search bookings saved in this browser.</p>
+            <p id="lookup-error" class="mt-3 text-sm font-semibold text-destructive" role="alert" hidden></p>
+          </form>
+          <div id="booking-results" class="mt-6 space-y-3" aria-live="polite">
+          </div>
+          <p class="mt-8 text-center text-muted-foreground">
+            Want to make a new booking? <a class="text-primary hover:underline" href="booking.html">Book now</a>
+          </p>
+        </section>
+        <template id="booking-result-template">
+        <article class="rounded-2xl border border-border bg-card p-5">
+          <div class="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-3">
+            <div class="min-w-0">
+              <h2 class="truncate text-lg font-semibold" data-booking="service">
+              </h2>
+              <p class="text-sm text-muted-foreground" data-booking="id">
+              </p>
+            </div>
+            <span class="inline-flex shrink-0 items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold capitalize" data-booking="status"></span>
+          </div>
+          <dl class="mt-4 grid grid-cols-2 gap-3 text-sm sm:grid-cols-4">
+            <div>
+              <dt class="text-muted-foreground">
+                Branch
+              </dt>
+              <dd class="font-semibold" data-booking="branch">
+              </dd>
+            </div>
+            <div>
+              <dt class="text-muted-foreground">
+                Date
+              </dt>
+              <dd class="font-semibold" data-booking="date">
+              </dd>
+            </div>
+            <div>
+              <dt class="text-muted-foreground">
+                Time
+              </dt>
+              <dd class="font-semibold" data-booking="time">
+              </dd>
+            </div>
+            <div>
+              <dt class="text-muted-foreground">
+                Price
+              </dt>
+              <dd class="font-semibold" data-booking="price">
+              </dd>
+            </div>
+          </dl>
+        </article>
+        </template>
+      </main>
+      <footer class="mt-24 border-t border-border bg-surface">
+        <div class="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-4">
+          <div class="md:col-span-2">
+            <p class="display text-3xl">
+              Ndibo&#x27;s <span class="text-primary">Hair Salon</span>
+            </p>
+            <p class="mt-3 max-w-sm font-serif text-lg italic text-muted-foreground">
+              Every cut tells a story. Mastering the art of grooming since 2015.
+            </p>
+            <div class="mt-5 flex flex-wrap gap-4 text-sm">
+              <a href="tel:+27818650310" class="inline-flex items-center gap-2 hover:text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone size-4 text-primary" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg> +27 81 865 0310</a>
+              <a href="https://wa.me/27818650310" target="_blank" rel="noreferrer" class="inline-flex items-center gap-2 hover:text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle size-4 text-primary" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path></svg> WhatsApp</a>
+            </div>
+          </div>
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-widest text-primary">
+              Pages
+            </p>
+            <ul class="mt-4 space-y-2 text-sm text-muted-foreground">
+              <li>
+                <a class="hover:text-foreground" href="services.html">Services &amp; prices</a>
+              </li>
+              <li>
+                <a class="hover:text-foreground" href="gallery.html">Gallery</a>
+              </li>
+              <li>
+                <a class="hover:text-foreground" href="about.html">About Ndibo</a>
+              </li>
+              <li>
+                <a class="hover:text-foreground" href="faq.html">Questions &amp; answers</a>
+              </li>
+              <li>
+                <a class="hover:text-foreground" href="booking.html">Book appointment</a>
+              </li>
+              <li>
+                <a class="hover:text-foreground active" href="check-booking.html" data-status="active" aria-current="page">Check booking status</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-widest text-primary">
+              Open
+            </p>
+            <ul class="mt-4 space-y-3 text-sm text-muted-foreground">
+              <li>
+                <span class="block text-foreground">Mpandoni Branch</span>Tue, Thu, Sat: 07:20–19:00
+              </li>
+              <li>
+                <span class="block text-foreground">Habegwa Branch</span>Mon, Wed, Fri: 09:00–19:00
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="border-t border-border">
+          <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-5 text-xs text-muted-foreground sm:px-6">
+            <p>
+              © 2026 Ndibo&#x27;s Hair Salon. All rights reserved.
+            </p>
+            <a class="hover:text-foreground" href="admin.html">Admin</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
